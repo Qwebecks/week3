@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgb(175, 250, 201);
+}
+
+.container {
+    background-color: white;
+    width: 75%;
+    height: 600px;
+    margin: 20px auto;
+}
+
+#red {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(255, 0, 0);
+    border: 4px solid grey;
+    margin: 0 auto;
+}
+
+#green {
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    border: 4px solid grey;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+#blue {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    border-top: 5px solid grey;
+    border-bottom: 10px dotted grey ;
+    border-left: 15px dashed grey ;
+    border-right: 20px double grey;
+    margin:10px auto;
+    padding: 10px;
+    
+}
